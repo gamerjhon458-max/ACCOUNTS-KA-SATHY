@@ -1,0 +1,2818 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>
+      Accounts Ka Sathy — Your Business. Our Accounting Intelligence.
+    </title>
+    <meta
+      name="description"
+      content="Premium accounting, GST, and tax services for Indian SMBs. Real human accountants on WhatsApp."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: { sans: ["Inter", "system-ui", "sans-serif"] },
+            colors: {
+              primary: "#2D0A4E",
+              accent: "#6C2BD9",
+              accent2: "#9333EA",
+              soft: "#F5F3FF",
+              muted: "#6b7280",
+            },
+            boxShadow: {
+              soft: "0 10px 30px -10px rgba(45,10,78,0.15)",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: "Inter", system-ui, sans-serif;
+        color: #1f1535;
+        background: #fff;
+      }
+      .gradient-text {
+        background: linear-gradient(90deg, #6c2bd9 0%, #9333ea 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+      .gradient-bg {
+        background: linear-gradient(135deg, #2d0a4e 0%, #3d1268 100%);
+      }
+      .fade-up {
+        opacity: 0;
+        transform: translateY(16px);
+        transition:
+          opacity 0.6s ease,
+          transform 0.6s ease;
+      }
+      .fade-up.in {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      .page {
+        display: none;
+      }
+      .page.active {
+        display: block;
+      }
+      details > summary {
+        list-style: none;
+        cursor: pointer;
+      }
+      details > summary::-webkit-details-marker {
+        display: none;
+      }
+      details[open] .faq-icon {
+        transform: rotate(45deg);
+      }
+      .faq-icon {
+        transition: transform 0.2s ease;
+      }
+      /* Hide scrollbars on category chips row */
+      .chip-row::-webkit-scrollbar {
+        display: none;
+      }
+    </style>
+  </head>
+  <body class="antialiased">
+    <!-- Announcement -->
+    <div
+      class="bg-primary text-white py-2 px-4 text-center text-sm font-medium tracking-wide"
+    >
+      Helping 1000+ businesses manage accounting smarter
+    </div>
+
+    <!-- ============ NAVBAR ============ -->
+    <header
+      class="sticky top-0 z-50 w-full border-b border-primary/5 bg-white/85 backdrop-blur-md"
+    >
+      <div
+        class="container mx-auto px-4 h-20 flex items-center justify-between gap-4"
+      >
+        <a href="#" data-page="home" class="nav-link flex items-center gap-2.5">
+          <!-- Logo SVG -->
+          <span class="relative w-11 h-11 shrink-0">
+            <svg
+              viewBox="0 0 44 44"
+              xmlns="http://www.w3.org/2000/svg"
+              class="w-full h-full drop-shadow-sm"
+              aria-label="Accounts Ka Sathy"
+              role="img"
+            >
+              <defs>
+                <linearGradient id="aks-grad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#2D0A4E" />
+                  <stop offset="55%" stop-color="#6C2BD9" />
+                  <stop offset="100%" stop-color="#9333EA" />
+                </linearGradient>
+              </defs>
+              <rect
+                x="0.5"
+                y="0.5"
+                width="43"
+                height="43"
+                rx="11"
+                fill="url(#aks-grad)"
+              />
+              <g transform="translate(10 10)">
+                <path
+                  d="M2 22 L9 4 L11.5 4 L12.5 6.5 L8 18 L4.5 22 Z"
+                  fill="white"
+                  opacity="0.95"
+                />
+                <path
+                  d="M14.5 4 L17 4 L24 22 L19.5 22 L17 16.5 L13.5 8 Z"
+                  fill="white"
+                  opacity="0.95"
+                />
+                <rect
+                  x="7"
+                  y="14"
+                  width="12"
+                  height="2"
+                  rx="1"
+                  fill="#9333EA"
+                />
+                <circle cx="9" cy="11.5" r="1.1" fill="#9333EA" />
+                <circle cx="13" cy="9.5" r="1.1" fill="#FBBF24" />
+                <circle cx="17" cy="7.5" r="1.1" fill="#FBBF24" />
+              </g>
+            </svg>
+          </span>
+          <span class="flex flex-col leading-none">
+            <span class="font-bold text-lg tracking-tight text-primary"
+              >Accounts Ka Sathy</span
+            >
+            <span
+              class="text-[10px] font-medium tracking-[0.18em] uppercase text-accent"
+              >Accounting Intelligence</span
+            >
+          </span>
+        </a>
+
+        <!-- Desktop Nav -->
+        <nav class="hidden lg:flex items-center gap-7" id="desktop-nav">
+          <a
+            href="#"
+            data-page="home"
+            class="nav-link text-sm font-medium text-primary/70 hover:text-accent transition-colors"
+            >Home</a
+          >
+          <a
+            href="#"
+            data-page="services"
+            class="nav-link text-sm font-medium text-primary/70 hover:text-accent transition-colors"
+            >Services</a
+          >
+          <a
+            href="#"
+            data-page="pricing"
+            class="nav-link text-sm font-medium text-primary/70 hover:text-accent transition-colors"
+            >Pricing</a
+          >
+          <a
+            href="#"
+            data-page="calculator"
+            class="nav-link text-sm font-medium text-primary/70 hover:text-accent transition-colors"
+            >Calculator</a
+          >
+          <a
+            href="#"
+            data-page="insights"
+            class="nav-link text-sm font-medium text-primary/70 hover:text-accent transition-colors"
+            >Insights</a
+          >
+          <a
+            href="#"
+            data-page="about"
+            class="nav-link text-sm font-medium text-primary/70 hover:text-accent transition-colors"
+            >About</a
+          >
+          <a
+            href="#"
+            data-page="faq"
+            class="nav-link text-sm font-medium text-primary/70 hover:text-accent transition-colors"
+            >FAQ</a
+          >
+          <a
+            href="#"
+            data-page="contact"
+            class="nav-link text-sm font-medium text-primary/70 hover:text-accent transition-colors"
+            >Contact</a
+          >
+          <a
+            href="https://wa.me/919073574155?text=Hi%20I%20need%20accounting%20help"
+            target="_blank"
+            rel="noopener"
+            class="bg-primary text-white hover:bg-primary/90 font-medium rounded-full px-6 py-2.5 text-sm"
+            >Contact Now</a
+          >
+        </nav>
+
+        <!-- Mobile toggle -->
+        <button
+          id="mobile-toggle"
+          class="lg:hidden p-2 text-primary"
+          aria-label="Toggle menu"
+        >
+          <svg
+            id="icon-open"
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+          <svg
+            id="icon-close"
+            class="hidden"
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile nav -->
+      <div
+        id="mobile-nav"
+        class="hidden lg:hidden border-t border-primary/5 bg-white px-4 py-4 flex-col gap-2"
+      >
+        <a
+          href="#"
+          data-page="home"
+          class="nav-link block text-base font-medium py-2.5 px-2 rounded-lg text-primary"
+          >Home</a
+        >
+        <a
+          href="#"
+          data-page="services"
+          class="nav-link block text-base font-medium py-2.5 px-2 rounded-lg text-primary"
+          >Services</a
+        >
+        <a
+          href="#"
+          data-page="pricing"
+          class="nav-link block text-base font-medium py-2.5 px-2 rounded-lg text-primary"
+          >Pricing</a
+        >
+        <a
+          href="#"
+          data-page="calculator"
+          class="nav-link block text-base font-medium py-2.5 px-2 rounded-lg text-primary"
+          >Calculator</a
+        >
+        <a
+          href="#"
+          data-page="insights"
+          class="nav-link block text-base font-medium py-2.5 px-2 rounded-lg text-primary"
+          >Insights</a
+        >
+        <a
+          href="#"
+          data-page="about"
+          class="nav-link block text-base font-medium py-2.5 px-2 rounded-lg text-primary"
+          >About</a
+        >
+        <a
+          href="#"
+          data-page="faq"
+          class="nav-link block text-base font-medium py-2.5 px-2 rounded-lg text-primary"
+          >FAQ</a
+        >
+        <a
+          href="#"
+          data-page="contact"
+          class="nav-link block text-base font-medium py-2.5 px-2 rounded-lg text-primary"
+          >Contact</a
+        >
+        <a
+          href="https://wa.me/919073574155?text=Hi%20I%20need%20accounting%20help"
+          target="_blank"
+          rel="noopener"
+          class="block w-full text-center bg-primary text-white rounded-full px-6 py-3 mt-2"
+          >Contact Now</a
+        >
+      </div>
+    </header>
+
+    <!-- ============ MAIN ============ -->
+    <main class="min-h-[calc(100dvh-400px)]">
+      <!-- ============ HOME ============ -->
+      <section id="page-home" class="page active">
+        <!-- Hero -->
+        <div
+          class="relative overflow-hidden bg-gradient-to-b from-soft to-white"
+        >
+          <div
+            class="absolute -top-40 -right-40 w-[500px] h-[500px] bg-accent/10 rounded-full blur-3xl"
+          ></div>
+          <div
+            class="container mx-auto px-4 py-20 md:py-28 grid lg:grid-cols-2 gap-12 items-center relative"
+          >
+            <div class="fade-up">
+              <span
+                class="inline-flex items-center gap-2 bg-white border border-primary/10 rounded-full px-4 py-1.5 text-sm font-medium text-primary/80 mb-6 shadow-sm"
+              >
+                ✨ Trusted by 1,000+ Indian SMBs
+              </span>
+              <h1
+                class="text-4xl md:text-5xl lg:text-6xl font-bold text-primary tracking-tight leading-[1.1]"
+              >
+                Your Business. <br /><span class="gradient-text"
+                  >Our Accounting Intelligence.</span
+                >
+              </h1>
+              <p class="mt-6 text-lg md:text-xl text-muted max-w-xl">
+                GST, bookkeeping, tax filing — all handled by real Chartered
+                Accountants on WhatsApp. Spend less time on numbers, more time
+                on growth.
+              </p>
+              <div class="mt-8 flex flex-col sm:flex-row gap-3">
+                <a
+                  href="https://wa.me/919073574155?text=Hi%20I%20need%20accounting%20help"
+                  target="_blank"
+                  rel="noopener"
+                  class="inline-flex items-center justify-center gap-2 bg-primary text-white rounded-full px-7 py-3.5 font-semibold hover:bg-primary/90 transition"
+                >
+                  💬 Chat on WhatsApp
+                </a>
+                <a
+                  href="#"
+                  data-page="services"
+                  class="nav-link inline-flex items-center justify-center gap-2 border border-primary/15 text-primary rounded-full px-7 py-3.5 font-semibold hover:bg-soft transition"
+                >
+                  See our services →
+                </a>
+              </div>
+              <div class="mt-10 flex items-center gap-6 text-sm text-muted">
+                <div>
+                  <span class="font-bold text-primary text-2xl">1,000+</span
+                  ><br />Happy clients
+                </div>
+                <div>
+                  <span class="font-bold text-primary text-2xl">8+ yrs</span
+                  ><br />CA expertise
+                </div>
+                <div>
+                  <span class="font-bold text-primary text-2xl">24h</span
+                  ><br />Onboarding
+                </div>
+              </div>
+            </div>
+
+            <div class="fade-up relative">
+              <div class="rounded-3xl gradient-bg p-8 shadow-soft text-white">
+                <div
+                  class="bg-white/10 backdrop-blur rounded-2xl p-6 border border-white/10"
+                >
+                  <div
+                    class="flex items-center justify-between text-sm text-white/70 mb-4"
+                  >
+                    <span>Monthly Dashboard</span><span>April 2026</span>
+                  </div>
+                  <div class="grid grid-cols-2 gap-4">
+                    <div
+                      class="bg-white/5 rounded-xl p-4 border border-white/10"
+                    >
+                      <div class="text-white/60 text-xs">Revenue</div>
+                      <div class="font-bold text-2xl">₹4.8L</div>
+                      <div class="text-emerald-300 text-xs mt-1">▲ 18%</div>
+                    </div>
+                    <div
+                      class="bg-white/5 rounded-xl p-4 border border-white/10"
+                    >
+                      <div class="text-white/60 text-xs">GST Filed</div>
+                      <div class="font-bold text-2xl">100%</div>
+                      <div class="text-emerald-300 text-xs mt-1">On time</div>
+                    </div>
+                    <div
+                      class="bg-white/5 rounded-xl p-4 border border-white/10 col-span-2"
+                    >
+                      <div class="text-white/60 text-xs mb-2">Cash Flow</div>
+                      <div class="flex items-end gap-1 h-16">
+                        <div
+                          class="flex-1 bg-accent/40 rounded-t"
+                          style="height: 35%"
+                        ></div>
+                        <div
+                          class="flex-1 bg-accent/60 rounded-t"
+                          style="height: 55%"
+                        ></div>
+                        <div
+                          class="flex-1 bg-accent/50 rounded-t"
+                          style="height: 45%"
+                        ></div>
+                        <div
+                          class="flex-1 bg-accent rounded-t"
+                          style="height: 75%"
+                        ></div>
+                        <div
+                          class="flex-1 bg-accent/70 rounded-t"
+                          style="height: 60%"
+                        ></div>
+                        <div
+                          class="flex-1 bg-accent rounded-t"
+                          style="height: 85%"
+                        ></div>
+                        <div
+                          class="flex-1 bg-accent2 rounded-t"
+                          style="height: 95%"
+                        ></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Services preview -->
+        <div class="py-20 md:py-24 bg-white">
+          <div class="container mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-14 fade-up">
+              <h2 class="text-3xl md:text-4xl font-bold text-primary mb-3">
+                Everything your business books need
+              </h2>
+              <p class="text-lg text-muted">
+                From day-to-day bookkeeping to year-end filings — one team, one
+                fixed monthly fee.
+              </p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+              <!-- card -->
+              <div
+                class="fade-up bg-soft border border-primary/5 rounded-2xl p-7 hover:-translate-y-1 hover:shadow-lg transition-all"
+              >
+                <div
+                  class="w-12 h-12 rounded-xl bg-white flex items-center justify-center text-2xl mb-4"
+                >
+                  📊
+                </div>
+                <h3 class="font-bold text-primary text-lg mb-2">Bookkeeping</h3>
+                <p class="text-sm text-muted">
+                  Accurate monthly books, bank reconciliation, and clear P&L
+                  statements.
+                </p>
+              </div>
+              <div
+                class="fade-up bg-soft border border-primary/5 rounded-2xl p-7 hover:-translate-y-1 hover:shadow-lg transition-all"
+              >
+                <div
+                  class="w-12 h-12 rounded-xl bg-white flex items-center justify-center text-2xl mb-4"
+                >
+                  🧾
+                </div>
+                <h3 class="font-bold text-primary text-lg mb-2">GST Filing</h3>
+                <p class="text-sm text-muted">
+                  Monthly & quarterly GST returns — never miss a deadline, never
+                  miss an ITC.
+                </p>
+              </div>
+              <div
+                class="fade-up bg-soft border border-primary/5 rounded-2xl p-7 hover:-translate-y-1 hover:shadow-lg transition-all"
+              >
+                <div
+                  class="w-12 h-12 rounded-xl bg-white flex items-center justify-center text-2xl mb-4"
+                >
+                  💰
+                </div>
+                <h3 class="font-bold text-primary text-lg mb-2">
+                  Tax Planning
+                </h3>
+                <p class="text-sm text-muted">
+                  Legally optimise your tax outgo with proactive year-round
+                  planning.
+                </p>
+              </div>
+              <div
+                class="fade-up bg-soft border border-primary/5 rounded-2xl p-7 hover:-translate-y-1 hover:shadow-lg transition-all"
+              >
+                <div
+                  class="w-12 h-12 rounded-xl bg-white flex items-center justify-center text-2xl mb-4"
+                >
+                  👥
+                </div>
+                <h3 class="font-bold text-primary text-lg mb-2">
+                  Payroll & TDS
+                </h3>
+                <p class="text-sm text-muted">
+                  Salary processing, payslips, PF, PT and TDS — fully automated.
+                </p>
+              </div>
+              <div
+                class="fade-up bg-soft border border-primary/5 rounded-2xl p-7 hover:-translate-y-1 hover:shadow-lg transition-all"
+              >
+                <div
+                  class="w-12 h-12 rounded-xl bg-white flex items-center justify-center text-2xl mb-4"
+                >
+                  🏢
+                </div>
+                <h3 class="font-bold text-primary text-lg mb-2">
+                  Business Setup
+                </h3>
+                <p class="text-sm text-muted">
+                  Company incorporation, MSME, IEC, GST registration — done in
+                  days.
+                </p>
+              </div>
+              <div
+                class="fade-up bg-soft border border-primary/5 rounded-2xl p-7 hover:-translate-y-1 hover:shadow-lg transition-all"
+              >
+                <div
+                  class="w-12 h-12 rounded-xl bg-white flex items-center justify-center text-2xl mb-4"
+                >
+                  🛡️
+                </div>
+                <h3 class="font-bold text-primary text-lg mb-2">
+                  Audit Support
+                </h3>
+                <p class="text-sm text-muted">
+                  Preparation, documentation, and representation for statutory
+                  audits.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonials -->
+        <div class="py-20 bg-soft">
+          <div class="container mx-auto px-4">
+            <h2
+              class="text-center text-3xl md:text-4xl font-bold text-primary mb-12 fade-up"
+            >
+              What our clients say
+            </h2>
+            <div class="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+              <div
+                class="fade-up bg-white rounded-2xl p-7 shadow-sm border border-primary/5"
+              >
+                <div class="text-amber-400 mb-3">★★★★★</div>
+                <p class="text-primary/80 mb-5">
+                  "They took over my GST and bookkeeping in a week. Best
+                  decision for my Salt Lake outlet — I sleep peacefully now."
+                </p>
+                <div class="flex items-center gap-3">
+                  <div
+                    class="w-10 h-10 rounded-full bg-accent/20 flex items-center justify-center font-bold text-accent"
+                  >
+                    RS
+                  </div>
+                  <div>
+                    <div class="font-semibold text-primary text-sm">
+                      Rohan Sharma
+                    </div>
+                    <div class="text-xs text-muted">Sharma Traders</div>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="fade-up bg-white rounded-2xl p-7 shadow-sm border border-primary/5"
+              >
+                <div class="text-amber-400 mb-3">★★★★★</div>
+                <p class="text-primary/80 mb-5">
+                  "WhatsApp updates every week. No more chasing my old CA.
+                  Finally an accounting team that respects time."
+                </p>
+                <div class="flex items-center gap-3">
+                  <div
+                    class="w-10 h-10 rounded-full bg-accent/20 flex items-center justify-center font-bold text-accent"
+                  >
+                    PG
+                  </div>
+                  <div>
+                    <div class="font-semibold text-primary text-sm">
+                      Priya Ghosh
+                    </div>
+                    <div class="text-xs text-muted">Bloom Boutique</div>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="fade-up bg-white rounded-2xl p-7 shadow-sm border border-primary/5"
+              >
+                <div class="text-amber-400 mb-3">★★★★★</div>
+                <p class="text-primary/80 mb-5">
+                  "Their tax planning saved us ₹1.2 lakh last year. Clear,
+                  honest, and proactive — exactly what a small business needs."
+                </p>
+                <div class="flex items-center gap-3">
+                  <div
+                    class="w-10 h-10 rounded-full bg-accent/20 flex items-center justify-center font-bold text-accent"
+                  >
+                    AK
+                  </div>
+                  <div>
+                    <div class="font-semibold text-primary text-sm">
+                      Amit Kumar
+                    </div>
+                    <div class="text-xs text-muted">Kumar Electronics</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CTA -->
+        <div class="py-20 bg-white">
+          <div class="container mx-auto px-4">
+            <div
+              class="gradient-bg rounded-3xl p-10 md:p-14 text-white text-center max-w-5xl mx-auto relative overflow-hidden"
+            >
+              <div
+                class="absolute top-0 right-0 w-96 h-96 bg-accent/30 rounded-full blur-3xl translate-x-1/3 -translate-y-1/3"
+              ></div>
+              <div class="relative">
+                <h2 class="text-3xl md:text-5xl font-bold leading-tight mb-4">
+                  Ready to clean up your books?
+                </h2>
+                <p class="text-white/80 text-lg mb-8 max-w-xl mx-auto">
+                  Free 15-minute consultation. No commitments. Just clarity.
+                </p>
+                <a
+                  href="https://wa.me/919073574155?text=Hi%20I%20need%20accounting%20help"
+                  target="_blank"
+                  rel="noopener"
+                  class="inline-flex items-center gap-2 bg-white text-primary font-semibold rounded-full px-8 py-4 hover:bg-soft transition"
+                >
+                  💬 Start on WhatsApp
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SERVICES ============ -->
+      <section id="page-services" class="page">
+        <div
+          class="bg-gradient-to-b from-soft to-white py-20 md:py-28 text-center"
+        >
+          <div class="container mx-auto px-4 fade-up">
+            <h1
+              class="text-4xl md:text-6xl font-bold text-primary tracking-tight"
+            >
+              Our <span class="gradient-text">Services</span>
+            </h1>
+            <p class="mt-6 text-lg md:text-xl text-muted max-w-2xl mx-auto">
+              A complete accounting partner for your growing business — wrapped
+              in one transparent monthly fee.
+            </p>
+          </div>
+        </div>
+
+        <div class="py-16 bg-white">
+          <div
+            class="container mx-auto px-4 grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-7xl mx-auto"
+          >
+            <!-- 9 service cards -->
+            <div
+              class="fade-up bg-soft rounded-2xl p-7 border border-primary/5"
+            >
+              <div
+                class="w-12 h-12 rounded-xl bg-white text-2xl flex items-center justify-center mb-4"
+              >
+                📊
+              </div>
+              <h3 class="font-bold text-primary text-xl mb-2">Bookkeeping</h3>
+              <p class="text-muted">
+                Accurate, audit-ready books every month with bank reconciliation
+                and detailed P&L.
+              </p>
+            </div>
+            <div
+              class="fade-up bg-soft rounded-2xl p-7 border border-primary/5"
+            >
+              <div
+                class="w-12 h-12 rounded-xl bg-white text-2xl flex items-center justify-center mb-4"
+              >
+                🧾
+              </div>
+              <h3 class="font-bold text-primary text-xl mb-2">
+                GST Filing & Returns
+              </h3>
+              <p class="text-muted">
+                GSTR-1, GSTR-3B, annual returns, e-invoicing, and ITC
+                reconciliation — all handled.
+              </p>
+            </div>
+            <div
+              class="fade-up bg-soft rounded-2xl p-7 border border-primary/5"
+            >
+              <div
+                class="w-12 h-12 rounded-xl bg-white text-2xl flex items-center justify-center mb-4"
+              >
+                💰
+              </div>
+              <h3 class="font-bold text-primary text-xl mb-2">
+                Income Tax Filing
+              </h3>
+              <p class="text-muted">
+                Personal and business ITR filing with year-round tax planning to
+                legally minimise outgo.
+              </p>
+            </div>
+            <div
+              class="fade-up bg-soft rounded-2xl p-7 border border-primary/5"
+            >
+              <div
+                class="w-12 h-12 rounded-xl bg-white text-2xl flex items-center justify-center mb-4"
+              >
+                👥
+              </div>
+              <h3 class="font-bold text-primary text-xl mb-2">Payroll & TDS</h3>
+              <p class="text-muted">
+                Monthly salaries, payslips, TDS, PF, PT, and ESIC compliance for
+                any team size.
+              </p>
+            </div>
+            <div
+              class="fade-up bg-soft rounded-2xl p-7 border border-primary/5"
+            >
+              <div
+                class="w-12 h-12 rounded-xl bg-white text-2xl flex items-center justify-center mb-4"
+              >
+                🏢
+              </div>
+              <h3 class="font-bold text-primary text-xl mb-2">
+                Business Registration
+              </h3>
+              <p class="text-muted">
+                Pvt Ltd, LLP, Proprietorship, MSME, IEC, GST, FSSAI — choose the
+                right structure.
+              </p>
+            </div>
+            <div
+              class="fade-up bg-soft rounded-2xl p-7 border border-primary/5"
+            >
+              <div
+                class="w-12 h-12 rounded-xl bg-white text-2xl flex items-center justify-center mb-4"
+              >
+                🛡️
+              </div>
+              <h3 class="font-bold text-primary text-xl mb-2">Audit Support</h3>
+              <p class="text-muted">
+                Statutory & internal audit preparation, documentation, and
+                representation.
+              </p>
+            </div>
+            <div
+              class="fade-up bg-soft rounded-2xl p-7 border border-primary/5"
+            >
+              <div
+                class="w-12 h-12 rounded-xl bg-white text-2xl flex items-center justify-center mb-4"
+              >
+                📈
+              </div>
+              <h3 class="font-bold text-primary text-xl mb-2">
+                Cashflow Advisory
+              </h3>
+              <p class="text-muted">
+                Forecasting, working-capital advice, and monthly business
+                reviews with real CAs.
+              </p>
+            </div>
+            <div
+              class="fade-up bg-soft rounded-2xl p-7 border border-primary/5"
+            >
+              <div
+                class="w-12 h-12 rounded-xl bg-white text-2xl flex items-center justify-center mb-4"
+              >
+                📑
+              </div>
+              <h3 class="font-bold text-primary text-xl mb-2">
+                Notice Handling
+              </h3>
+              <p class="text-muted">
+                End-to-end response and representation for GST and Income Tax
+                notices.
+              </p>
+            </div>
+            <div
+              class="fade-up bg-soft rounded-2xl p-7 border border-primary/5"
+            >
+              <div
+                class="w-12 h-12 rounded-xl bg-white text-2xl flex items-center justify-center mb-4"
+              >
+                🤝
+              </div>
+              <h3 class="font-bold text-primary text-xl mb-2">Mentorship</h3>
+              <p class="text-muted">
+                1-on-1 strategy calls with senior advisors to grow profitably
+                and sustainably.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="py-20 bg-soft">
+          <div class="container mx-auto px-4 text-center max-w-3xl">
+            <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">
+              Not sure what you need?
+            </h2>
+            <p class="text-muted text-lg mb-6">
+              Tell us about your business — we'll recommend exactly the right
+              mix.
+            </p>
+            <a
+              href="https://wa.me/919073574155?text=Hi%20I%20need%20accounting%20help"
+              target="_blank"
+              rel="noopener"
+              class="inline-flex items-center gap-2 bg-primary text-white rounded-full px-7 py-3.5 font-semibold hover:bg-primary/90"
+              >💬 Get a recommendation</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ PRICING ============ -->
+      <section id="page-pricing" class="page">
+        <div
+          class="bg-gradient-to-b from-soft to-white py-20 md:py-28 text-center"
+        >
+          <div class="container mx-auto px-4 fade-up">
+            <span
+              class="inline-flex items-center gap-2 bg-white border border-primary/10 rounded-full px-4 py-1.5 text-sm font-medium text-primary/80 mb-6 shadow-sm"
+              >✨ Transparent pricing, no surprises</span
+            >
+            <h1
+              class="text-4xl md:text-6xl font-bold text-primary tracking-tight max-w-4xl mx-auto leading-[1.1]"
+            >
+              Simple plans for
+              <span class="gradient-text">every business stage</span>
+            </h1>
+            <p class="mt-6 text-lg md:text-xl text-muted max-w-2xl mx-auto">
+              Pay monthly, cancel anytime. All plans include real human
+              accountants — no robo-bookkeeping.
+            </p>
+          </div>
+        </div>
+
+        <div class="py-16 bg-white">
+          <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-6 lg:gap-8 max-w-6xl mx-auto">
+              <!-- Starter -->
+              <div
+                class="fade-up bg-white rounded-3xl p-8 border border-primary/10 shadow-sm flex flex-col"
+              >
+                <h3 class="text-2xl font-bold text-primary mb-2">Starter</h3>
+                <p class="text-sm text-muted mb-6">
+                  For new shops & freelancers just getting started.
+                </p>
+                <div class="flex items-baseline gap-1 mb-6">
+                  <span class="text-5xl font-bold text-primary">₹999</span
+                  ><span class="text-base text-muted">/month</span>
+                </div>
+                <ul class="space-y-3 mb-8 flex-1 text-sm text-primary/80">
+                  <li class="flex gap-3">
+                    <span
+                      class="w-5 h-5 rounded-full bg-soft text-accent flex items-center justify-center text-xs"
+                      >✓</span
+                    >Monthly bookkeeping (up to 100 transactions)
+                  </li>
+                  <li class="flex gap-3">
+                    <span
+                      class="w-5 h-5 rounded-full bg-soft text-accent flex items-center justify-center text-xs"
+                      >✓</span
+                    >GST registration assistance
+                  </li>
+                  <li class="flex gap-3">
+                    <span
+                      class="w-5 h-5 rounded-full bg-soft text-accent flex items-center justify-center text-xs"
+                      >✓</span
+                    >Quarterly GST return filing
+                  </li>
+                  <li class="flex gap-3">
+                    <span
+                      class="w-5 h-5 rounded-full bg-soft text-accent flex items-center justify-center text-xs"
+                      >✓</span
+                    >Basic monthly P&L statement
+                  </li>
+                  <li class="flex gap-3">
+                    <span
+                      class="w-5 h-5 rounded-full bg-soft text-accent flex items-center justify-center text-xs"
+                      >✓</span
+                    >Email support within 24 hours
+                  </li>
+                </ul>
+                <a
+                  href="https://wa.me/919073574155?text=Hi%20I%20need%20accounting%20help"
+                  target="_blank"
+                  rel="noopener"
+                  class="block text-center bg-primary text-white rounded-full py-3 font-semibold hover:bg-primary/90"
+                  >Start with Starter</a
+                >
+              </div>
+
+              <!-- Growth (highlighted) -->
+              <div
+                class="fade-up relative gradient-bg text-white rounded-3xl p-8 border-2 border-accent shadow-2xl md:scale-105 flex flex-col"
+              >
+                <div
+                  class="absolute -top-3 left-1/2 -translate-x-1/2 bg-gradient-to-r from-accent to-accent2 text-white text-xs font-semibold uppercase tracking-wider px-4 py-1 rounded-full shadow-lg"
+                >
+                  Most popular
+                </div>
+                <h3 class="text-2xl font-bold mb-2">Growth</h3>
+                <p class="text-sm text-white/70 mb-6">
+                  Most popular for growing small businesses.
+                </p>
+                <div class="flex items-baseline gap-1 mb-6">
+                  <span class="text-5xl font-bold">₹2,499</span
+                  ><span class="text-base text-white/60">/month</span>
+                </div>
+                <ul class="space-y-3 mb-8 flex-1 text-sm text-white/90">
+                  <li class="flex gap-3">
+                    <span
+                      class="w-5 h-5 rounded-full bg-accent text-white flex items-center justify-center text-xs"
+                      >✓</span
+                    >Unlimited bookkeeping & reconciliation
+                  </li>
+                  <li class="flex gap-3">
+                    <span
+                      class="w-5 h-5 rounded-full bg-accent text-white flex items-center justify-center text-xs"
+                      >✓</span
+                    >Monthly GST return filing
+                  </li>
+                  <li class="flex gap-3">
+                    <span
+                      class="w-5 h-5 rounded-full bg-accent text-white flex items-center justify-center text-xs"
+                      >✓</span
+                    >Income tax planning & filing
+                  </li>
+                  <li class="flex gap-3">
+                    <span
+                      class="w-5 h-5 rounded-full bg-accent text-white flex items-center justify-center text-xs"
+                      >✓</span
+                    >Detailed monthly financial reports
+                  </li>
+                  <li class="flex gap-3">
+                    <span
+                      class="w-5 h-5 rounded-full bg-accent text-white flex items-center justify-center text-xs"
+                      >✓</span
+                    >Quarterly business review call
+                  </li>
+                  <li class="flex gap-3">
+                    <span
+                      class="w-5 h-5 rounded-full bg-accent text-white flex items-center justify-center text-xs"
+                      >✓</span
+                    >WhatsApp support — same day
+                  </li>
+                </ul>
+                <a
+                  href="https://wa.me/919073574155?text=Hi%20I%20need%20accounting%20help"
+                  target="_blank"
+                  rel="noopener"
+                  class="block text-center bg-white text-primary rounded-full py-3 font-semibold hover:bg-soft"
+                  >Choose Growth</a
+                >
+              </div>
+
+              <!-- Scale -->
+              <div
+                class="fade-up bg-white rounded-3xl p-8 border border-primary/10 shadow-sm flex flex-col"
+              >
+                <h3 class="text-2xl font-bold text-primary mb-2">Scale</h3>
+                <p class="text-sm text-muted mb-6">
+                  For established businesses with complex needs.
+                </p>
+                <div class="flex items-baseline gap-1 mb-6">
+                  <span class="text-5xl font-bold text-primary">₹4,999</span
+                  ><span class="text-base text-muted">/month</span>
+                </div>
+                <ul class="space-y-3 mb-8 flex-1 text-sm text-primary/80">
+                  <li class="flex gap-3">
+                    <span
+                      class="w-5 h-5 rounded-full bg-soft text-accent flex items-center justify-center text-xs"
+                      >✓</span
+                    >Everything in Growth
+                  </li>
+                  <li class="flex gap-3">
+                    <span
+                      class="w-5 h-5 rounded-full bg-soft text-accent flex items-center justify-center text-xs"
+                      >✓</span
+                    >Dedicated accountant
+                  </li>
+                  <li class="flex gap-3">
+                    <span
+                      class="w-5 h-5 rounded-full bg-soft text-accent flex items-center justify-center text-xs"
+                      >✓</span
+                    >Cashflow forecasting & advisory
+                  </li>
+                  <li class="flex gap-3">
+                    <span
+                      class="w-5 h-5 rounded-full bg-soft text-accent flex items-center justify-center text-xs"
+                      >✓</span
+                    >TDS & payroll management
+                  </li>
+                  <li class="flex gap-3">
+                    <span
+                      class="w-5 h-5 rounded-full bg-soft text-accent flex items-center justify-center text-xs"
+                      >✓</span
+                    >Compliance calendar & reminders
+                  </li>
+                  <li class="flex gap-3">
+                    <span
+                      class="w-5 h-5 rounded-full bg-soft text-accent flex items-center justify-center text-xs"
+                      >✓</span
+                    >1-on-1 monthly strategy session
+                  </li>
+                </ul>
+                <a
+                  href="https://wa.me/919073574155?text=Hi%20I%20need%20accounting%20help"
+                  target="_blank"
+                  rel="noopener"
+                  class="block text-center bg-primary text-white rounded-full py-3 font-semibold hover:bg-primary/90"
+                  >Choose Scale</a
+                >
+              </div>
+            </div>
+            <p class="text-center text-sm text-muted mt-10">
+              All prices in INR. GST applicable. Need something custom?
+              <a
+                href="https://wa.me/919073574155"
+                target="_blank"
+                class="text-accent font-semibold hover:underline"
+                >Chat with us</a
+              >.
+            </p>
+          </div>
+        </div>
+
+        <div class="py-20 bg-soft">
+          <div class="container mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+              <h2 class="text-3xl md:text-4xl font-bold text-primary mb-3">
+                Add-ons available with every plan
+              </h2>
+              <p class="text-lg text-muted">
+                Need something extra? Pick and choose what your business
+                actually requires.
+              </p>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+              <div
+                class="fade-up bg-white p-6 rounded-2xl border border-primary/5 hover:-translate-y-1 hover:shadow-lg transition"
+              >
+                <h4 class="font-semibold text-primary mb-2">
+                  Mentorship Sessions
+                </h4>
+                <p class="text-sm text-muted">
+                  1-on-1 strategy calls with a senior advisor.
+                </p>
+              </div>
+              <div
+                class="fade-up bg-white p-6 rounded-2xl border border-primary/5 hover:-translate-y-1 hover:shadow-lg transition"
+              >
+                <h4 class="font-semibold text-primary mb-2">
+                  GST Notice Handling
+                </h4>
+                <p class="text-sm text-muted">
+                  End-to-end response to any GST notice you receive.
+                </p>
+              </div>
+              <div
+                class="fade-up bg-white p-6 rounded-2xl border border-primary/5 hover:-translate-y-1 hover:shadow-lg transition"
+              >
+                <h4 class="font-semibold text-primary mb-2">Audit Support</h4>
+                <p class="text-sm text-muted">
+                  Preparation and representation for statutory audits.
+                </p>
+              </div>
+              <div
+                class="fade-up bg-white p-6 rounded-2xl border border-primary/5 hover:-translate-y-1 hover:shadow-lg transition"
+              >
+                <h4 class="font-semibold text-primary mb-2">Business Setup</h4>
+                <p class="text-sm text-muted">
+                  Company incorporation, MSME, IEC, and trademark.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ INSIGHTS ============ -->
+      <section id="page-insights" class="page">
+        <div
+          class="bg-gradient-to-b from-soft to-white py-20 md:py-28 text-center"
+        >
+          <div class="container mx-auto px-4 fade-up">
+            <span
+              class="inline-flex items-center gap-2 bg-white border border-primary/10 rounded-full px-4 py-1.5 text-sm font-medium text-primary/80 mb-6 shadow-sm"
+              >📚 Insights & Resources</span
+            >
+            <h1
+              class="text-4xl md:text-6xl font-bold text-primary tracking-tight"
+            >
+              Smart accounting,
+              <span class="gradient-text">smarter business</span>
+            </h1>
+            <p class="mt-6 text-lg md:text-xl text-muted max-w-2xl mx-auto">
+              Practical guides, frameworks, and case studies — written by Indian
+              CAs for Indian business owners.
+            </p>
+          </div>
+        </div>
+
+        <!-- Filters -->
+        <div class="py-8 bg-white border-b border-primary/5">
+          <div class="container mx-auto px-4">
+            <div class="flex flex-wrap items-center justify-center gap-2">
+              <button
+                class="px-4 py-2 rounded-full text-sm font-medium bg-primary text-white"
+              >
+                All
+              </button>
+              <button
+                class="px-4 py-2 rounded-full text-sm font-medium bg-soft text-primary/70 hover:bg-accent/10"
+              >
+                GST Filing
+              </button>
+              <button
+                class="px-4 py-2 rounded-full text-sm font-medium bg-soft text-primary/70 hover:bg-accent/10"
+              >
+                Tax Planning
+              </button>
+              <button
+                class="px-4 py-2 rounded-full text-sm font-medium bg-soft text-primary/70 hover:bg-accent/10"
+              >
+                Cash Flow
+              </button>
+              <button
+                class="px-4 py-2 rounded-full text-sm font-medium bg-soft text-primary/70 hover:bg-accent/10"
+              >
+                Bookkeeping
+              </button>
+              <button
+                class="px-4 py-2 rounded-full text-sm font-medium bg-soft text-primary/70 hover:bg-accent/10"
+              >
+                Compliance
+              </button>
+              <button
+                class="px-4 py-2 rounded-full text-sm font-medium bg-soft text-primary/70 hover:bg-accent/10"
+              >
+                Growth
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Featured -->
+        <div class="py-16 bg-white">
+          <div class="container mx-auto px-4">
+            <div
+              class="gradient-bg rounded-3xl p-8 md:p-12 text-white grid lg:grid-cols-2 gap-10 items-center relative overflow-hidden"
+            >
+              <div
+                class="absolute top-0 right-0 w-96 h-96 bg-accent/30 rounded-full blur-3xl translate-x-1/3 -translate-y-1/3"
+              ></div>
+              <div class="relative">
+                <span
+                  class="inline-block bg-white/10 text-white text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full mb-4"
+                  >Featured</span
+                >
+                <span class="block text-accent2 font-semibold text-sm mb-3"
+                  >GST Filing</span
+                >
+                <h2 class="text-3xl md:text-4xl font-bold leading-tight mb-4">
+                  GST Returns Made Simple: A 2026 Guide for Indian SMBs
+                </h2>
+                <p class="text-white/80 text-lg leading-relaxed mb-6">
+                  Filing GST every month doesn't have to drain your week. Here's
+                  the framework our experts use to file returns for 1000+
+                  businesses in under an hour, every single month.
+                </p>
+                <div class="flex items-center gap-5 text-sm text-white/60 mb-6">
+                  <span>📅 April 22, 2026</span><span>⏱️ 8 min read</span>
+                </div>
+                <a
+                  href="#"
+                  class="inline-flex items-center gap-2 text-white font-semibold hover:gap-3 transition-all"
+                  >Read full article →</a
+                >
+              </div>
+              <div class="relative hidden lg:flex justify-center">
+                <div
+                  class="w-72 h-72 bg-white/5 rounded-3xl border border-white/10 flex items-center justify-center text-9xl"
+                >
+                  📄
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Articles -->
+        <div class="py-16 bg-soft">
+          <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-primary mb-10">
+              Latest articles
+            </h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+              <!-- 6 article cards -->
+              <article
+                class="fade-up bg-white rounded-2xl overflow-hidden border border-primary/5 hover:-translate-y-1 hover:shadow-lg transition cursor-pointer"
+              >
+                <div
+                  class="h-40 bg-gradient-to-br from-soft to-purple-200 flex items-center justify-center text-6xl relative"
+                >
+                  🧮
+                  <span
+                    class="absolute top-3 left-3 text-xs font-semibold bg-white/90 text-primary px-3 py-1 rounded-full"
+                    >Tax Planning</span
+                  >
+                </div>
+                <div class="p-6">
+                  <h3 class="font-bold text-lg text-primary mb-2">
+                    5 Legal Tax-Saving Moves Every Indian Business Owner Misses
+                  </h3>
+                  <p class="text-sm text-muted mb-4">
+                    From Section 80C beyond LIC to depreciation tricks no one
+                    teaches — small moves that add up to big tax savings.
+                  </p>
+                  <div class="flex justify-between text-xs text-muted">
+                    <span>📅 Apr 15, 2026</span><span>⏱️ 6 min</span>
+                  </div>
+                </div>
+              </article>
+              <article
+                class="fade-up bg-white rounded-2xl overflow-hidden border border-primary/5 hover:-translate-y-1 hover:shadow-lg transition cursor-pointer"
+              >
+                <div
+                  class="h-40 bg-gradient-to-br from-soft to-purple-200 flex items-center justify-center text-6xl relative"
+                >
+                  📈
+                  <span
+                    class="absolute top-3 left-3 text-xs font-semibold bg-white/90 text-primary px-3 py-1 rounded-full"
+                    >Cash Flow</span
+                  >
+                </div>
+                <div class="p-6">
+                  <h3 class="font-bold text-lg text-primary mb-2">
+                    Why Most Small Businesses Fail at Cash Flow (And How to Fix
+                    It)
+                  </h3>
+                  <p class="text-sm text-muted mb-4">
+                    Profit on paper doesn't pay your suppliers. The weekly cash
+                    flow ritual every founder should run.
+                  </p>
+                  <div class="flex justify-between text-xs text-muted">
+                    <span>📅 Apr 8, 2026</span><span>⏱️ 5 min</span>
+                  </div>
+                </div>
+              </article>
+              <article
+                class="fade-up bg-white rounded-2xl overflow-hidden border border-primary/5 hover:-translate-y-1 hover:shadow-lg transition cursor-pointer"
+              >
+                <div
+                  class="h-40 bg-gradient-to-br from-soft to-purple-200 flex items-center justify-center text-6xl relative"
+                >
+                  📖
+                  <span
+                    class="absolute top-3 left-3 text-xs font-semibold bg-white/90 text-primary px-3 py-1 rounded-full"
+                    >Bookkeeping</span
+                  >
+                </div>
+                <div class="p-6">
+                  <h3 class="font-bold text-lg text-primary mb-2">
+                    Personal vs Business Accounts: Why You Must Separate Them
+                    Today
+                  </h3>
+                  <p class="text-sm text-muted mb-4">
+                    The single biggest mistake first-time founders make — and
+                    the 10-minute fix that protects you legally and financially.
+                  </p>
+                  <div class="flex justify-between text-xs text-muted">
+                    <span>📅 Apr 1, 2026</span><span>⏱️ 4 min</span>
+                  </div>
+                </div>
+              </article>
+              <article
+                class="fade-up bg-white rounded-2xl overflow-hidden border border-primary/5 hover:-translate-y-1 hover:shadow-lg transition cursor-pointer"
+              >
+                <div
+                  class="h-40 bg-gradient-to-br from-soft to-purple-200 flex items-center justify-center text-6xl relative"
+                >
+                  🧾
+                  <span
+                    class="absolute top-3 left-3 text-xs font-semibold bg-white/90 text-primary px-3 py-1 rounded-full"
+                    >GST Filing</span
+                  >
+                </div>
+                <div class="p-6">
+                  <h3 class="font-bold text-lg text-primary mb-2">
+                    Input Tax Credit Explained: Reclaim ₹50,000+ You're Leaving
+                    on the Table
+                  </h3>
+                  <p class="text-sm text-muted mb-4">
+                    A complete walkthrough of ITC eligibility, common
+                    rejections, and the documentation that gets you paid back.
+                  </p>
+                  <div class="flex justify-between text-xs text-muted">
+                    <span>📅 Mar 24, 2026</span><span>⏱️ 7 min</span>
+                  </div>
+                </div>
+              </article>
+              <article
+                class="fade-up bg-white rounded-2xl overflow-hidden border border-primary/5 hover:-translate-y-1 hover:shadow-lg transition cursor-pointer"
+              >
+                <div
+                  class="h-40 bg-gradient-to-br from-soft to-purple-200 flex items-center justify-center text-6xl relative"
+                >
+                  📋
+                  <span
+                    class="absolute top-3 left-3 text-xs font-semibold bg-white/90 text-primary px-3 py-1 rounded-full"
+                    >Compliance</span
+                  >
+                </div>
+                <div class="p-6">
+                  <h3 class="font-bold text-lg text-primary mb-2">
+                    TDS for First-Time Employers: A Founder's Survival Guide
+                  </h3>
+                  <p class="text-sm text-muted mb-4">
+                    Hired your first employee? Here's everything about TDS,
+                    professional tax, and PF that you can't ignore.
+                  </p>
+                  <div class="flex justify-between text-xs text-muted">
+                    <span>📅 Mar 17, 2026</span><span>⏱️ 6 min</span>
+                  </div>
+                </div>
+              </article>
+              <article
+                class="fade-up bg-white rounded-2xl overflow-hidden border border-primary/5 hover:-translate-y-1 hover:shadow-lg transition cursor-pointer"
+              >
+                <div
+                  class="h-40 bg-gradient-to-br from-soft to-purple-200 flex items-center justify-center text-6xl relative"
+                >
+                  🚀
+                  <span
+                    class="absolute top-3 left-3 text-xs font-semibold bg-white/90 text-primary px-3 py-1 rounded-full"
+                    >Growth</span
+                  >
+                </div>
+                <div class="p-6">
+                  <h3 class="font-bold text-lg text-primary mb-2">
+                    From Shopkeeper to CEO: The Financial Habits That Made the
+                    Difference
+                  </h3>
+                  <p class="text-sm text-muted mb-4">
+                    Real stories from three of our clients who transformed their
+                    books — and their lives — in under a year.
+                  </p>
+                  <div class="flex justify-between text-xs text-muted">
+                    <span>📅 Mar 10, 2026</span><span>⏱️ 9 min</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ ABOUT ============ -->
+      <section id="page-about" class="page">
+        <div class="bg-gradient-to-b from-soft to-white py-20 md:py-28">
+          <div
+            class="container mx-auto px-4 grid lg:grid-cols-2 gap-12 items-center"
+          >
+            <div class="fade-up">
+              <span
+                class="inline-flex items-center gap-2 bg-white border border-primary/10 rounded-full px-4 py-1.5 text-sm font-medium text-primary/80 mb-6 shadow-sm"
+                >About us</span
+              >
+              <h1
+                class="text-4xl md:text-6xl font-bold text-primary tracking-tight"
+              >
+                Built by accountants,
+                <span class="gradient-text">for businesses</span>
+              </h1>
+              <p class="mt-6 text-lg text-muted">
+                Accounts Ka Sathy was founded with one belief — every Indian
+                small business deserves the same quality of accounting that big
+                companies enjoy, at a price that makes sense.
+              </p>
+              <p class="mt-4 text-lg text-muted">
+                Today, we serve over 1,000 SMBs across India with a team of
+                Chartered Accountants, Company Secretaries, and accounting
+                professionals — all reachable on WhatsApp.
+              </p>
+            </div>
+            <div class="fade-up gradient-bg rounded-3xl p-2 shadow-soft">
+              <div
+                class="bg-white/10 backdrop-blur rounded-2xl aspect-square flex items-center justify-center text-8xl"
+              >
+                📊
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Values -->
+        <div class="py-20 bg-white">
+          <div class="container mx-auto px-4">
+            <h2
+              class="text-center text-3xl md:text-4xl font-bold text-primary mb-12 fade-up"
+            >
+              What we stand for
+            </h2>
+            <div class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+              <div class="fade-up bg-soft rounded-2xl p-7 text-center">
+                <div class="text-4xl mb-3">🤝</div>
+                <h3 class="font-bold text-primary text-lg mb-2">Trust</h3>
+                <p class="text-sm text-muted">
+                  Honest advice, transparent pricing, no hidden fees.
+                </p>
+              </div>
+              <div class="fade-up bg-soft rounded-2xl p-7 text-center">
+                <div class="text-4xl mb-3">⚡</div>
+                <h3 class="font-bold text-primary text-lg mb-2">Speed</h3>
+                <p class="text-sm text-muted">
+                  Same-day WhatsApp responses, week-long onboarding.
+                </p>
+              </div>
+              <div class="fade-up bg-soft rounded-2xl p-7 text-center">
+                <div class="text-4xl mb-3">🎯</div>
+                <h3 class="font-bold text-primary text-lg mb-2">Expertise</h3>
+                <p class="text-sm text-muted">
+                  8+ years of experience handling Indian SMB accounting.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Founder Section -->
+        <div class="py-20 md:py-24 bg-soft">
+          <div class="container mx-auto px-4">
+            <div class="text-center max-w-3xl mx-auto mb-14 fade-up">
+              <span
+                class="inline-flex items-center gap-2 bg-white border border-primary/10 rounded-full px-4 py-1.5 text-sm font-medium text-primary/80 mb-6 shadow-sm"
+                >Meet the leadership</span
+              >
+              <h2 class="text-3xl md:text-4xl font-bold text-primary mb-3">
+                The mind behind your financial success
+              </h2>
+              <p class="text-lg text-muted">
+                A founder who has helped over a thousand Indian businesses turn
+                their books into a growth engine.
+              </p>
+            </div>
+
+            <div
+              class="grid lg:grid-cols-5 gap-10 items-center max-w-6xl mx-auto"
+            >
+              <!-- Photo -->
+              <div class="fade-up lg:col-span-2 relative">
+                <div
+                  class="absolute -inset-3 gradient-bg rounded-[2rem] opacity-20 blur-2xl"
+                ></div>
+                <div
+                  class="relative bg-gradient-to-br from-accent/20 to-primary/10 rounded-3xl p-2 shadow-soft"
+                >
+                  <img
+                    src="data:image/jpeg;base64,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"
+                    alt="Vishal Singh — Founder & CEO of Accounts Ka Sathy"
+                    class="w-full aspect-[4/5] object-cover object-top rounded-[1.3rem] border-4 border-white"
+                  />
+                </div>
+              </div>
+
+              <!-- Bio -->
+              <div class="fade-up lg:col-span-3">
+                <h3 class="text-3xl md:text-4xl font-bold text-primary mb-1">
+                  Vishal Singh
+                </h3>
+                <p
+                  class="text-accent font-semibold uppercase tracking-wider text-sm mb-6"
+                >
+                  Founder & CEO
+                </p>
+                <blockquote
+                  class="border-l-4 border-accent pl-5 text-lg md:text-xl text-primary/80 italic leading-relaxed mb-6"
+                >
+                  "Our goal isn't just to balance books. It's to give business
+                  owners the ultimate luxury — the freedom to focus on their
+                  vision, knowing their financial foundation is rock solid."
+                </blockquote>
+                <p class="text-muted leading-relaxed mb-6">
+                  Vishal founded Accounts Ka Sathy after watching too many
+                  brilliant Indian founders drown in compliance, GST notices,
+                  and confusing books. With a background in accounting and 8+
+                  years working with SMBs, he set out to build a modern,
+                  technology-enabled firm that brings enterprise-grade financial
+                  intelligence to small businesses — delivered in plain English
+                  (or Hindi) over WhatsApp.
+                </p>
+
+                <div class="grid grid-cols-3 gap-4 mb-8">
+                  <div
+                    class="bg-white rounded-xl p-4 border border-primary/5 text-center"
+                  >
+                    <div class="text-2xl font-bold gradient-text">1,000+</div>
+                    <div class="text-xs text-muted mt-1">Clients served</div>
+                  </div>
+                  <div
+                    class="bg-white rounded-xl p-4 border border-primary/5 text-center"
+                  >
+                    <div class="text-2xl font-bold gradient-text">8+ yrs</div>
+                    <div class="text-xs text-muted mt-1">SMB experience</div>
+                  </div>
+                  <div
+                    class="bg-white rounded-xl p-4 border border-primary/5 text-center"
+                  >
+                    <div class="text-2xl font-bold gradient-text">₹50Cr+</div>
+                    <div class="text-xs text-muted mt-1">Books managed</div>
+                  </div>
+                </div>
+
+                <a
+                  href="https://wa.me/919073574155?text=Hi%20Vishal%2C%20I%20need%20accounting%20help"
+                  target="_blank"
+                  rel="noopener"
+                  class="inline-flex items-center gap-2 bg-primary text-white rounded-full px-7 py-3.5 font-semibold hover:bg-primary/90 transition"
+                  >💬 Connect with Vishal</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stats -->
+        <div class="py-20 bg-white">
+          <div
+            class="container mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto text-center"
+          >
+            <div class="fade-up">
+              <div class="text-4xl md:text-5xl font-bold gradient-text">
+                1,000+
+              </div>
+              <div class="text-muted mt-2">Businesses served</div>
+            </div>
+            <div class="fade-up">
+              <div class="text-4xl md:text-5xl font-bold gradient-text">8+</div>
+              <div class="text-muted mt-2">Years of expertise</div>
+            </div>
+            <div class="fade-up">
+              <div class="text-4xl md:text-5xl font-bold gradient-text">
+                ₹50Cr+
+              </div>
+              <div class="text-muted mt-2">Books managed</div>
+            </div>
+            <div class="fade-up">
+              <div class="text-4xl md:text-5xl font-bold gradient-text">
+                98%
+              </div>
+              <div class="text-muted mt-2">Client retention</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ FAQ ============ -->
+      <section id="page-faq" class="page">
+        <div
+          class="bg-gradient-to-b from-soft to-white py-20 md:py-28 text-center"
+        >
+          <div class="container mx-auto px-4 fade-up">
+            <span
+              class="inline-flex items-center gap-2 bg-white border border-primary/10 rounded-full px-4 py-1.5 text-sm font-medium text-primary/80 mb-6 shadow-sm"
+              >❓ Frequently asked questions</span
+            >
+            <h1
+              class="text-4xl md:text-6xl font-bold text-primary tracking-tight max-w-3xl mx-auto"
+            >
+              Everything you wanted to ask
+            </h1>
+            <p class="mt-6 text-lg md:text-xl text-muted max-w-2xl mx-auto">
+              Honest answers to the most common questions Indian business owners
+              ask us. Can't find yours? Message us on WhatsApp.
+            </p>
+          </div>
+        </div>
+
+        <div class="py-16 bg-white">
+          <div class="container mx-auto px-4 max-w-4xl mx-auto space-y-12">
+            <!-- Category 1 -->
+            <div>
+              <div class="flex items-center gap-3 mb-6">
+                <div
+                  class="w-1.5 h-8 rounded-full bg-gradient-to-b from-accent to-accent2"
+                ></div>
+                <h2 class="text-2xl md:text-3xl font-bold text-primary">
+                  Getting Started
+                </h2>
+              </div>
+              <div
+                class="bg-soft/40 rounded-2xl px-6 md:px-8 divide-y divide-primary/10"
+              >
+                <details class="py-5">
+                  <summary class="flex justify-between items-start gap-4">
+                    <span class="font-semibold text-lg text-primary"
+                      >How do I sign up for Accounts Ka Sathy?</span
+                    ><span
+                      class="faq-icon w-8 h-8 rounded-full bg-soft text-accent flex items-center justify-center shrink-0"
+                      >+</span
+                    >
+                  </summary>
+                  <p class="pt-3 text-muted">
+                    Simply message us on WhatsApp at +91 9073574155 with a quick
+                    note about your business. We'll set up a free 15-minute
+                    consultation, recommend the right plan, and onboard you
+                    within 48 hours.
+                  </p>
+                </details>
+                <details class="py-5">
+                  <summary class="flex justify-between items-start gap-4">
+                    <span class="font-semibold text-lg text-primary"
+                      >Do I need to switch my existing accountant
+                      immediately?</span
+                    ><span
+                      class="faq-icon w-8 h-8 rounded-full bg-soft text-accent flex items-center justify-center shrink-0"
+                      >+</span
+                    >
+                  </summary>
+                  <p class="pt-3 text-muted">
+                    Not at all. We can run in parallel for the first month so
+                    you experience the difference. Once you're confident, we
+                    handle the transition end-to-end including taking over your
+                    books, returns, and prior records.
+                  </p>
+                </details>
+                <details class="py-5">
+                  <summary class="flex justify-between items-start gap-4">
+                    <span class="font-semibold text-lg text-primary"
+                      >What documents do I need to share to get started?</span
+                    ><span
+                      class="faq-icon w-8 h-8 rounded-full bg-soft text-accent flex items-center justify-center shrink-0"
+                      >+</span
+                    >
+                  </summary>
+                  <p class="pt-3 text-muted">
+                    Basic KYC (PAN, Aadhaar), business registration, GST
+                    certificate (if any), and access to your bank statements or
+                    accounting software. We'll send you a simple checklist on
+                    WhatsApp.
+                  </p>
+                </details>
+              </div>
+            </div>
+
+            <!-- Category 2 -->
+            <div>
+              <div class="flex items-center gap-3 mb-6">
+                <div
+                  class="w-1.5 h-8 rounded-full bg-gradient-to-b from-accent to-accent2"
+                ></div>
+                <h2 class="text-2xl md:text-3xl font-bold text-primary">
+                  Pricing & Plans
+                </h2>
+              </div>
+              <div
+                class="bg-soft/40 rounded-2xl px-6 md:px-8 divide-y divide-primary/10"
+              >
+                <details class="py-5">
+                  <summary class="flex justify-between items-start gap-4">
+                    <span class="font-semibold text-lg text-primary"
+                      >Are the prices fixed monthly?</span
+                    ><span
+                      class="faq-icon w-8 h-8 rounded-full bg-soft text-accent flex items-center justify-center shrink-0"
+                      >+</span
+                    >
+                  </summary>
+                  <p class="pt-3 text-muted">
+                    Yes — fully transparent monthly pricing in INR. No hidden
+                    fees, no surprise invoices. You only pay extra if you add an
+                    optional service like notice handling or business setup.
+                  </p>
+                </details>
+                <details class="py-5">
+                  <summary class="flex justify-between items-start gap-4">
+                    <span class="font-semibold text-lg text-primary"
+                      >Can I upgrade or downgrade my plan?</span
+                    ><span
+                      class="faq-icon w-8 h-8 rounded-full bg-soft text-accent flex items-center justify-center shrink-0"
+                      >+</span
+                    >
+                  </summary>
+                  <p class="pt-3 text-muted">
+                    Absolutely. You can switch plans any month. If your business
+                    grows, move to Growth or Scale. If things slow down, you can
+                    downgrade — no penalty, ever.
+                  </p>
+                </details>
+                <details class="py-5">
+                  <summary class="flex justify-between items-start gap-4">
+                    <span class="font-semibold text-lg text-primary"
+                      >Do you offer a discount for annual payment?</span
+                    ><span
+                      class="faq-icon w-8 h-8 rounded-full bg-soft text-accent flex items-center justify-center shrink-0"
+                      >+</span
+                    >
+                  </summary>
+                  <p class="pt-3 text-muted">
+                    Yes — pay annually and get 2 months free across all three
+                    plans. Message us on WhatsApp for the annual coupon.
+                  </p>
+                </details>
+              </div>
+            </div>
+
+            <!-- Category 3 -->
+            <div>
+              <div class="flex items-center gap-3 mb-6">
+                <div
+                  class="w-1.5 h-8 rounded-full bg-gradient-to-b from-accent to-accent2"
+                ></div>
+                <h2 class="text-2xl md:text-3xl font-bold text-primary">
+                  Services
+                </h2>
+              </div>
+              <div
+                class="bg-soft/40 rounded-2xl px-6 md:px-8 divide-y divide-primary/10"
+              >
+                <details class="py-5">
+                  <summary class="flex justify-between items-start gap-4">
+                    <span class="font-semibold text-lg text-primary"
+                      >Do you handle GST notices and replies?</span
+                    ><span
+                      class="faq-icon w-8 h-8 rounded-full bg-soft text-accent flex items-center justify-center shrink-0"
+                      >+</span
+                    >
+                  </summary>
+                  <p class="pt-3 text-muted">
+                    Yes. GST notice handling is available as an add-on for any
+                    plan. Our experts draft, file, and follow up on every reply
+                    on your behalf.
+                  </p>
+                </details>
+                <details class="py-5">
+                  <summary class="flex justify-between items-start gap-4">
+                    <span class="font-semibold text-lg text-primary"
+                      >Can you help with income tax return filing?</span
+                    ><span
+                      class="faq-icon w-8 h-8 rounded-full bg-soft text-accent flex items-center justify-center shrink-0"
+                      >+</span
+                    >
+                  </summary>
+                  <p class="pt-3 text-muted">
+                    Income tax planning and filing is included in the Growth and
+                    Scale plans for both proprietors and small companies. We'll
+                    also optimize your tax outgo legally.
+                  </p>
+                </details>
+                <details class="py-5">
+                  <summary class="flex justify-between items-start gap-4">
+                    <span class="font-semibold text-lg text-primary"
+                      >Do you provide accounting software?</span
+                    ><span
+                      class="faq-icon w-8 h-8 rounded-full bg-soft text-accent flex items-center justify-center shrink-0"
+                      >+</span
+                    >
+                  </summary>
+                  <p class="pt-3 text-muted">
+                    We work with whatever you already use — Tally, Zoho Books,
+                    QuickBooks, or just bank statements. If you don't have
+                    software, we'll set you up on a free starter tool.
+                  </p>
+                </details>
+              </div>
+            </div>
+
+            <!-- Category 4 -->
+            <div>
+              <div class="flex items-center gap-3 mb-6">
+                <div
+                  class="w-1.5 h-8 rounded-full bg-gradient-to-b from-accent to-accent2"
+                ></div>
+                <h2 class="text-2xl md:text-3xl font-bold text-primary">
+                  Trust & Security
+                </h2>
+              </div>
+              <div
+                class="bg-soft/40 rounded-2xl px-6 md:px-8 divide-y divide-primary/10"
+              >
+                <details class="py-5">
+                  <summary class="flex justify-between items-start gap-4">
+                    <span class="font-semibold text-lg text-primary"
+                      >Is my financial data safe with you?</span
+                    ><span
+                      class="faq-icon w-8 h-8 rounded-full bg-soft text-accent flex items-center justify-center shrink-0"
+                      >+</span
+                    >
+                  </summary>
+                  <p class="pt-3 text-muted">
+                    Absolutely. We use bank-grade encryption, NDA-bound team
+                    members, and ISO-aligned security practices. Your data is
+                    never shared with third parties.
+                  </p>
+                </details>
+                <details class="py-5">
+                  <summary class="flex justify-between items-start gap-4">
+                    <span class="font-semibold text-lg text-primary"
+                      >Are you certified accountants?</span
+                    ><span
+                      class="faq-icon w-8 h-8 rounded-full bg-soft text-accent flex items-center justify-center shrink-0"
+                      >+</span
+                    >
+                  </summary>
+                  <p class="pt-3 text-muted">
+                    Our team includes Chartered Accountants, Company
+                    Secretaries, and qualified accounting professionals with 8+
+                    years of combined experience serving Indian SMBs.
+                  </p>
+                </details>
+                <details class="py-5">
+                  <summary class="flex justify-between items-start gap-4">
+                    <span class="font-semibold text-lg text-primary"
+                      >What happens if I'm not satisfied?</span
+                    ><span
+                      class="faq-icon w-8 h-8 rounded-full bg-soft text-accent flex items-center justify-center shrink-0"
+                      >+</span
+                    >
+                  </summary>
+                  <p class="pt-3 text-muted">
+                    First month is risk-free. If we don't meet expectations, you
+                    cancel and pay nothing. After that, you can cancel anytime
+                    with 7 days notice — your data is exported back to you in
+                    full.
+                  </p>
+                </details>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="py-20 bg-soft">
+          <div class="container mx-auto px-4">
+            <div
+              class="gradient-bg rounded-3xl p-10 md:p-14 text-white text-center max-w-4xl mx-auto relative overflow-hidden"
+            >
+              <div
+                class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-accent/20 rounded-full blur-3xl"
+              ></div>
+              <div class="relative">
+                <div class="text-5xl mb-3">💬</div>
+                <h3 class="text-3xl md:text-4xl font-bold mb-4">
+                  Still have questions?
+                </h3>
+                <p class="text-white/80 text-lg mb-8 max-w-xl mx-auto">
+                  Our team typically responds within minutes on WhatsApp during
+                  business hours.
+                </p>
+                <a
+                  href="https://wa.me/919073574155?text=Hi%20I%20need%20accounting%20help"
+                  target="_blank"
+                  rel="noopener"
+                  class="inline-flex items-center gap-2 bg-white text-primary font-semibold rounded-full px-8 py-4 hover:bg-soft"
+                  >Ask us on WhatsApp</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section id="page-contact" class="page">
+        <div
+          class="bg-gradient-to-b from-soft to-white py-20 md:py-28 text-center"
+        >
+          <div class="container mx-auto px-4 fade-up">
+            <span
+              class="inline-flex items-center gap-2 bg-white border border-primary/10 rounded-full px-4 py-1.5 text-sm font-medium text-primary/80 mb-6 shadow-sm"
+              >💬 We're here to help</span
+            >
+            <h1
+              class="text-4xl md:text-6xl font-bold text-primary tracking-tight"
+            >
+              Let's talk about your <span class="gradient-text">numbers</span>
+            </h1>
+            <p class="mt-6 text-lg md:text-xl text-muted max-w-2xl mx-auto">
+              Free 15-minute consultation. No pressure, no jargon — just honest
+              advice from real accountants.
+            </p>
+          </div>
+        </div>
+
+        <!-- Channels -->
+        <div class="py-16 bg-white">
+          <div
+            class="container mx-auto px-4 grid md:grid-cols-3 gap-6 max-w-6xl"
+          >
+            <a
+              href="https://wa.me/919073574155?text=Hi%20I%20need%20accounting%20help"
+              target="_blank"
+              rel="noopener"
+              class="fade-up gradient-bg text-white rounded-2xl p-7 border border-accent/30 shadow-lg hover:-translate-y-1 transition-all"
+            >
+              <div
+                class="w-12 h-12 rounded-xl bg-accent flex items-center justify-center text-2xl mb-5"
+              >
+                💬
+              </div>
+              <h3 class="font-bold text-xl mb-1">WhatsApp</h3>
+              <p class="text-sm text-white/70 mb-4">
+                Fastest response — usually within minutes.
+              </p>
+              <p class="font-semibold mb-3">+91 9073574155</p>
+              <span class="text-sm font-semibold text-accent2"
+                >Open WhatsApp →</span
+              >
+            </a>
+            <a
+              href="tel:+919073574155"
+              class="fade-up bg-soft rounded-2xl p-7 border border-primary/5 hover:-translate-y-1 hover:shadow-md transition"
+            >
+              <div
+                class="w-12 h-12 rounded-xl bg-white flex items-center justify-center text-2xl mb-5"
+              >
+                📞
+              </div>
+              <h3 class="font-bold text-xl text-primary mb-1">Call us</h3>
+              <p class="text-sm text-muted mb-4">
+                Mon to Sat, 10:00 AM – 7:00 PM IST
+              </p>
+              <p class="font-semibold text-primary mb-3">+91 9073574155</p>
+              <span class="text-sm font-semibold text-accent">Call now →</span>
+            </a>
+            <a
+              href="mailto:hello@accountskasathy.com"
+              class="fade-up bg-soft rounded-2xl p-7 border border-primary/5 hover:-translate-y-1 hover:shadow-md transition"
+            >
+              <div
+                class="w-12 h-12 rounded-xl bg-white flex items-center justify-center text-2xl mb-5"
+              >
+                📧
+              </div>
+              <h3 class="font-bold text-xl text-primary mb-1">Email</h3>
+              <p class="text-sm text-muted mb-4">
+                We reply to every email within 1 business day.
+              </p>
+              <p class="font-semibold text-primary mb-3">
+                hello@accountskasathy.com
+              </p>
+              <span class="text-sm font-semibold text-accent"
+                >Send email →</span
+              >
+            </a>
+          </div>
+        </div>
+
+        <!-- Form + Info -->
+        <div class="py-16 bg-soft">
+          <div
+            class="container mx-auto px-4 grid lg:grid-cols-5 gap-10 max-w-6xl"
+          >
+            <form
+              id="contact-form"
+              class="lg:col-span-3 bg-white rounded-3xl p-8 md:p-10 shadow-sm border border-primary/5 space-y-5"
+            >
+              <div>
+                <h2 class="text-3xl font-bold text-primary mb-2">
+                  Send us a message
+                </h2>
+                <p class="text-muted">
+                  Fill in a few details and we'll get back to you on WhatsApp.
+                </p>
+              </div>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-sm font-medium text-primary mb-1.5"
+                    >Your name *</label
+                  ><input
+                    required
+                    name="name"
+                    class="w-full h-12 px-4 rounded-xl border border-primary/10 bg-soft/40 focus:outline-none focus:ring-2 focus:ring-accent"
+                    placeholder="Rohan Sharma"
+                  />
+                </div>
+                <div>
+                  <label class="block text-sm font-medium text-primary mb-1.5"
+                    >Business name</label
+                  ><input
+                    name="business"
+                    class="w-full h-12 px-4 rounded-xl border border-primary/10 bg-soft/40 focus:outline-none focus:ring-2 focus:ring-accent"
+                    placeholder="Sharma Traders"
+                  />
+                </div>
+              </div>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-sm font-medium text-primary mb-1.5"
+                    >Phone *</label
+                  ><input
+                    required
+                    type="tel"
+                    name="phone"
+                    class="w-full h-12 px-4 rounded-xl border border-primary/10 bg-soft/40 focus:outline-none focus:ring-2 focus:ring-accent"
+                    placeholder="+91 9XXXXXXXXX"
+                  />
+                </div>
+                <div>
+                  <label class="block text-sm font-medium text-primary mb-1.5"
+                    >Email</label
+                  ><input
+                    type="email"
+                    name="email"
+                    class="w-full h-12 px-4 rounded-xl border border-primary/10 bg-soft/40 focus:outline-none focus:ring-2 focus:ring-accent"
+                    placeholder="you@business.com"
+                  />
+                </div>
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-primary mb-1.5"
+                  >I'm interested in</label
+                >
+                <select
+                  name="interest"
+                  class="w-full h-12 px-4 rounded-xl border border-primary/10 bg-soft/40 focus:outline-none focus:ring-2 focus:ring-accent"
+                >
+                  <option>Bookkeeping & GST</option>
+                  <option>Income Tax Filing</option>
+                  <option>Business Setup / Registration</option>
+                  <option>Payroll & TDS</option>
+                  <option>Audit Support</option>
+                  <option>Just exploring</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-primary mb-1.5"
+                  >Tell us a bit more</label
+                >
+                <textarea
+                  name="message"
+                  rows="4"
+                  class="w-full px-4 py-3 rounded-xl border border-primary/10 bg-soft/40 focus:outline-none focus:ring-2 focus:ring-accent resize-none"
+                  placeholder="What's the biggest accounting headache you'd like solved?"
+                ></textarea>
+              </div>
+              <button
+                type="submit"
+                class="w-full bg-primary hover:bg-primary/90 text-white rounded-full h-14 font-semibold"
+              >
+                📨 Send via WhatsApp
+              </button>
+              <p class="text-xs text-center text-muted">
+                By submitting, you agree to be contacted on WhatsApp. We never
+                share your data.
+              </p>
+            </form>
+
+            <div class="lg:col-span-2 space-y-6">
+              <div class="bg-white rounded-2xl p-7 border border-primary/5">
+                <div
+                  class="w-12 h-12 rounded-xl bg-soft flex items-center justify-center text-2xl mb-4"
+                >
+                  📍
+                </div>
+                <h3 class="font-bold text-primary text-lg mb-2">Office</h3>
+                <p class="text-muted">
+                  Salt Lake, Sector V<br />Kolkata, West Bengal — 700091<br />India
+                </p>
+              </div>
+              <div class="bg-white rounded-2xl p-7 border border-primary/5">
+                <div
+                  class="w-12 h-12 rounded-xl bg-soft flex items-center justify-center text-2xl mb-4"
+                >
+                  🕒
+                </div>
+                <h3 class="font-bold text-primary text-lg mb-2">
+                  Working hours
+                </h3>
+                <ul class="text-muted text-sm space-y-1.5">
+                  <li class="flex justify-between">
+                    <span>Monday – Friday</span
+                    ><span class="text-primary font-medium">10 AM – 7 PM</span>
+                  </li>
+                  <li class="flex justify-between">
+                    <span>Saturday</span
+                    ><span class="text-primary font-medium">10 AM – 4 PM</span>
+                  </li>
+                  <li class="flex justify-between">
+                    <span>Sunday</span
+                    ><span class="text-primary font-medium">Closed</span>
+                  </li>
+                </ul>
+                <p class="text-xs text-accent font-medium mt-4">
+                  WhatsApp messages monitored daily.
+                </p>
+              </div>
+              <div
+                class="gradient-bg text-white rounded-2xl p-7 border border-accent/20"
+              >
+                <h3 class="font-bold text-xl mb-2">Prefer WhatsApp?</h3>
+                <p class="text-white/70 text-sm mb-5">
+                  Skip the form — message us directly and get a real human in
+                  minutes.
+                </p>
+                <a
+                  href="https://wa.me/919073574155?text=Hi%20I%20need%20accounting%20help"
+                  target="_blank"
+                  rel="noopener"
+                  class="block text-center bg-white text-primary rounded-full h-12 leading-[3rem] font-semibold hover:bg-soft"
+                  >Open WhatsApp</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="py-16 bg-white">
+          <div class="container mx-auto px-4 max-w-6xl">
+            <h2
+              class="text-3xl md:text-4xl font-bold text-primary mb-3 text-center"
+            >
+              Find us
+            </h2>
+            <p class="text-muted text-lg mb-10 text-center">
+              Drop by our Kolkata office — appointments preferred.
+            </p>
+            <div
+              class="rounded-3xl overflow-hidden shadow-sm border border-primary/5"
+            >
+              <iframe
+                title="Office location"
+                loading="lazy"
+                class="w-full h-[400px] md:h-[480px] border-0"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=88.4220%2C22.5650%2C88.4470%2C22.5800&layer=mapnik&marker=22.5726%2C88.4338"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ============ PAGE: CALCULATOR ============ -->
+      <section id="page-calculator" class="page">
+        <!-- Hero -->
+        <div class="bg-gradient-to-b from-soft to-white py-20 md:py-28">
+          <div class="container mx-auto px-4 text-center max-w-3xl">
+            <div
+              class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-primary/10 text-sm font-medium text-primary mb-5 shadow-sm"
+            >
+              🧮 Free tool
+            </div>
+            <h1
+              class="fade-up text-4xl md:text-5xl lg:text-6xl font-bold text-primary tracking-tight leading-[1.1]"
+            >
+              GST Calculator &amp;
+              <span
+                class="text-transparent bg-clip-text bg-gradient-to-r from-accent to-[#9333EA]"
+                >smart comparisons</span
+              >
+            </h1>
+            <p class="fade-up mt-5 text-lg text-primary/60">
+              Calculate GST in seconds, then see why hundreds of Indian
+              businesses choose us over keeping an in-house accountant.
+            </p>
+          </div>
+        </div>
+
+        <!-- Calculator Card -->
+        <div class="py-16 md:py-20 bg-white">
+          <div class="container mx-auto px-4 max-w-5xl">
+            <div class="text-center mb-10">
+              <div
+                class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-soft text-xs font-semibold uppercase tracking-wider text-primary mb-4"
+              >
+                Free Tool
+              </div>
+              <h2 class="text-3xl md:text-4xl font-bold text-primary">
+                GST Calculator
+              </h2>
+              <p class="text-primary/60 mt-3 max-w-xl mx-auto">
+                Calculate GST instantly. Add or remove GST from any amount, at
+                any standard Indian GST rate.
+              </p>
+            </div>
+
+            <div
+              class="bg-white border border-primary/10 rounded-3xl shadow-sm p-6 md:p-10"
+            >
+              <div class="grid lg:grid-cols-2 gap-8 lg:gap-12 items-stretch">
+                <!-- Inputs -->
+                <div>
+                  <div
+                    class="inline-flex p-1 bg-soft rounded-full mb-8"
+                    id="gst-mode-tabs"
+                  >
+                    <button
+                      type="button"
+                      data-mode="add"
+                      class="gst-mode-btn px-5 py-2 text-sm font-semibold rounded-full transition-all bg-primary text-white shadow"
+                    >
+                      Add GST
+                    </button>
+                    <button
+                      type="button"
+                      data-mode="remove"
+                      class="gst-mode-btn px-5 py-2 text-sm font-semibold rounded-full transition-all text-primary/70 hover:text-primary"
+                    >
+                      Remove GST
+                    </button>
+                  </div>
+
+                  <label
+                    class="block text-sm font-semibold text-primary mb-2"
+                    id="gst-amount-label"
+                    >Amount (excluding GST)</label
+                  >
+                  <div class="relative mb-6">
+                    <span
+                      class="absolute left-4 top-1/2 -translate-y-1/2 text-primary/50 font-semibold"
+                      >₹</span
+                    >
+                    <input
+                      id="gst-amount"
+                      type="number"
+                      inputmode="decimal"
+                      min="0"
+                      value="10000"
+                      placeholder="0"
+                      class="w-full pl-10 pr-4 py-4 text-lg font-medium border border-primary/15 rounded-xl focus:outline-none focus:ring-2 focus:ring-accent/40 focus:border-accent"
+                    />
+                  </div>
+
+                  <label class="block text-sm font-semibold text-primary mb-3"
+                    >GST Rate</label
+                  >
+                  <div class="grid grid-cols-4 gap-2" id="gst-rate-tabs">
+                    <button
+                      type="button"
+                      data-rate="5"
+                      class="gst-rate-btn py-3 rounded-xl text-sm font-semibold transition-all border bg-white text-primary border-primary/15 hover:border-accent"
+                    >
+                      5%
+                    </button>
+                    <button
+                      type="button"
+                      data-rate="12"
+                      class="gst-rate-btn py-3 rounded-xl text-sm font-semibold transition-all border bg-white text-primary border-primary/15 hover:border-accent"
+                    >
+                      12%
+                    </button>
+                    <button
+                      type="button"
+                      data-rate="18"
+                      class="gst-rate-btn py-3 rounded-xl text-sm font-semibold transition-all border bg-primary text-white border-primary shadow"
+                    >
+                      18%
+                    </button>
+                    <button
+                      type="button"
+                      data-rate="28"
+                      class="gst-rate-btn py-3 rounded-xl text-sm font-semibold transition-all border bg-white text-primary border-primary/15 hover:border-accent"
+                    >
+                      28%
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Output -->
+                <div
+                  class="bg-primary text-white rounded-2xl p-6 md:p-8 flex flex-col justify-between"
+                >
+                  <div class="space-y-5">
+                    <div>
+                      <p
+                        class="text-xs uppercase tracking-widest text-white/60"
+                      >
+                        Base amount
+                      </p>
+                      <p
+                        id="gst-base"
+                        class="text-2xl md:text-3xl font-bold mt-1"
+                      >
+                        ₹10,000.00
+                      </p>
+                    </div>
+                    <div class="border-t border-white/10 pt-5">
+                      <p
+                        class="text-xs uppercase tracking-widest text-white/60"
+                      >
+                        GST (<span id="gst-rate-display">18</span>%)
+                      </p>
+                      <p
+                        id="gst-tax"
+                        class="text-2xl md:text-3xl font-bold mt-1 text-accent"
+                      >
+                        ₹1,800.00
+                      </p>
+                    </div>
+                    <div class="border-t border-white/10 pt-5">
+                      <p
+                        class="text-xs uppercase tracking-widest text-white/60"
+                      >
+                        Total amount
+                      </p>
+                      <p
+                        id="gst-total"
+                        class="text-3xl md:text-4xl font-extrabold mt-1"
+                      >
+                        ₹11,800.00
+                      </p>
+                    </div>
+                  </div>
+                  <a
+                    id="gst-wa-link"
+                    href="https://wa.me/919073574155"
+                    target="_blank"
+                    rel="noopener"
+                    class="mt-6 inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-semibold py-3 px-5 rounded-full transition-colors"
+                  >
+                    💬 File this on WhatsApp
+                  </a>
+                </div>
+              </div>
+              <p class="text-xs text-primary/50 text-center mt-6">
+                For indicative purposes only. Confirm rates and applicability
+                with our experts.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Comparison Table -->
+        <div class="py-16 md:py-20 bg-soft">
+          <div class="container mx-auto px-4 max-w-5xl">
+            <div class="text-center mb-10">
+              <div
+                class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white text-xs font-semibold uppercase tracking-wider text-primary mb-4"
+              >
+                Side-by-side
+              </div>
+              <h2 class="text-3xl md:text-4xl font-bold text-primary">
+                Why Accounts Ka Sathy vs an in-house accountant?
+              </h2>
+              <p class="text-primary/60 mt-3 max-w-2xl mx-auto">
+                Get the same expertise (and more) at a fraction of the cost —
+                without the HR headaches.
+              </p>
+            </div>
+            <div
+              class="bg-white border border-primary/10 rounded-3xl shadow-sm overflow-hidden"
+            >
+              <div class="overflow-x-auto">
+                <table class="w-full text-left">
+                  <thead>
+                    <tr class="bg-soft">
+                      <th class="px-6 py-5 text-sm font-bold text-primary">
+                        Feature
+                      </th>
+                      <th
+                        class="px-6 py-5 text-sm font-bold text-primary/70"
+                      >
+                        In-house CA
+                      </th>
+                      <th
+                        class="px-6 py-5 text-sm font-bold text-white bg-gradient-to-r from-accent to-[#9333EA]"
+                      >
+                        Accounts Ka Sathy ✓
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody id="comparison-tbody"></tbody>
+                </table>
+              </div>
+            </div>
+            <div class="text-center mt-10">
+              <a
+                href="https://wa.me/919073574155?text=Hi%2C%20I%20want%20to%20switch%20to%20Accounts%20Ka%20Sathy.%20Please%20share%20next%20steps."
+                target="_blank"
+                rel="noopener"
+                class="inline-flex items-center gap-2 bg-primary text-white hover:bg-primary/90 rounded-full px-8 h-14 font-semibold"
+                >💬 Talk to an expert on WhatsApp</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="bg-primary text-white pt-16 pb-8">
+      <div class="container mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-5 gap-12 mb-12">
+          <div class="md:col-span-2">
+            <a
+              href="#"
+              data-page="home"
+              class="nav-link flex items-center gap-2.5"
+            >
+              <span class="relative w-11 h-11 shrink-0">
+                <svg
+                  viewBox="0 0 44 44"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="w-full h-full"
+                >
+                  <rect
+                    x="0.5"
+                    y="0.5"
+                    width="43"
+                    height="43"
+                    rx="11"
+                    fill="rgba(255,255,255,0.08)"
+                    stroke="rgba(255,255,255,0.25)"
+                  />
+                  <g transform="translate(10 10)">
+                    <path
+                      d="M2 22 L9 4 L11.5 4 L12.5 6.5 L8 18 L4.5 22 Z"
+                      fill="white"
+                    />
+                    <path
+                      d="M14.5 4 L17 4 L24 22 L19.5 22 L17 16.5 L13.5 8 Z"
+                      fill="white"
+                    />
+                    <rect
+                      x="7"
+                      y="14"
+                      width="12"
+                      height="2"
+                      rx="1"
+                      fill="white"
+                    />
+                    <circle cx="9" cy="11.5" r="1.1" fill="white" />
+                    <circle cx="13" cy="9.5" r="1.1" fill="white" />
+                    <circle cx="17" cy="7.5" r="1.1" fill="white" />
+                  </g>
+                </svg>
+              </span>
+              <span class="flex flex-col leading-none">
+                <span class="font-bold text-lg tracking-tight text-white"
+                  >Accounts Ka Sathy</span
+                >
+                <span
+                  class="text-[10px] font-medium tracking-[0.18em] uppercase text-white/60"
+                  >Accounting Intelligence</span
+                >
+              </span>
+            </a>
+            <p class="text-white/70 max-w-sm mt-6 mb-6">
+              Your Business. Our Accounting Intelligence. We handle the numbers
+              so you can focus on growing your business.
+            </p>
+            <div class="flex gap-3">
+              <a
+                href="https://wa.me/919073574155"
+                target="_blank"
+                rel="noopener"
+                class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-accent transition"
+                >💬</a
+              >
+              <a
+                href="https://instagram.com"
+                target="_blank"
+                rel="noopener"
+                class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-accent transition"
+                >📷</a
+              >
+              <a
+                href="mailto:hello@accountskasathy.com"
+                class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-accent transition"
+                >✉️</a
+              >
+            </div>
+          </div>
+          <div>
+            <h4 class="font-semibold text-base mb-5">Company</h4>
+            <ul class="flex flex-col gap-3 text-sm text-white/70">
+              <li>
+                <a href="#" data-page="home" class="nav-link hover:text-white"
+                  >Home</a
+                >
+              </li>
+              <li>
+                <a href="#" data-page="about" class="nav-link hover:text-white"
+                  >About</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  data-page="insights"
+                  class="nav-link hover:text-white"
+                  >Insights</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  data-page="contact"
+                  class="nav-link hover:text-white"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-semibold text-base mb-5">Resources</h4>
+            <ul class="flex flex-col gap-3 text-sm text-white/70">
+              <li>
+                <a
+                  href="#"
+                  data-page="services"
+                  class="nav-link hover:text-white"
+                  >Services</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  data-page="pricing"
+                  class="nav-link hover:text-white"
+                  >Pricing</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  data-page="calculator"
+                  class="nav-link hover:text-white"
+                  >GST Calculator</a
+                >
+              </li>
+              <li>
+                <a href="#" data-page="faq" class="nav-link hover:text-white"
+                  >FAQ</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  data-page="insights"
+                  class="nav-link hover:text-white"
+                  >Insights</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-semibold text-base mb-5">Get in touch</h4>
+            <ul class="flex flex-col gap-3 text-sm text-white/70">
+              <li>📞 +91 9073574155</li>
+              <li>
+                💬
+                <a
+                  href="https://wa.me/919073574155"
+                  target="_blank"
+                  class="hover:text-white"
+                  >Chat on WhatsApp</a
+                >
+              </li>
+              <li>✉️ hello@accountskasathy.com</li>
+            </ul>
+          </div>
+        </div>
+        <div
+          class="border-t border-white/10 pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-white/50 text-sm"
+        >
+          <p>
+            © <span id="year"></span> Accounts Ka Sathy. All rights reserved.
+          </p>
+          <div class="flex gap-6">
+            <a href="#" class="hover:text-white">Privacy Policy</a
+            ><a href="#" class="hover:text-white">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a
+      href="https://wa.me/919073574155?text=Hi%20I%20need%20accounting%20help"
+      target="_blank"
+      rel="noopener"
+      class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white shadow-2xl flex items-center justify-center text-2xl animate-pulse"
+      aria-label="WhatsApp"
+      >💬</a
+    >
+
+    <script>
+      // SPA-style page switching
+      function showPage(name) {
+        document
+          .querySelectorAll(".page")
+          .forEach((p) => p.classList.remove("active"));
+        const target = document.getElementById("page-" + name);
+        if (target) target.classList.add("active");
+
+        // active nav state
+        document.querySelectorAll("#desktop-nav .nav-link").forEach((a) => {
+          const isActive = a.getAttribute("data-page") === name;
+          a.classList.toggle("text-accent", isActive);
+          a.classList.toggle("text-primary/70", !isActive);
+        });
+
+        window.scrollTo({ top: 0, behavior: "instant" });
+
+        // re-trigger fade-up animations on new page
+        const els = target ? target.querySelectorAll(".fade-up") : [];
+        els.forEach((el) => el.classList.remove("in"));
+        requestAnimationFrame(() => observeFadeUp());
+      }
+
+      document.addEventListener("click", (e) => {
+        const a = e.target.closest(".nav-link");
+        if (!a) return;
+        const page = a.getAttribute("data-page");
+        if (!page) return;
+        e.preventDefault();
+        showPage(page);
+        // close mobile nav after click
+        const mobileNav = document.getElementById("mobile-nav");
+        mobileNav.classList.add("hidden");
+        document.getElementById("icon-open").classList.remove("hidden");
+        document.getElementById("icon-close").classList.add("hidden");
+      });
+
+      // Mobile nav toggle
+      const toggle = document.getElementById("mobile-toggle");
+      const mobileNav = document.getElementById("mobile-nav");
+      toggle.addEventListener("click", () => {
+        mobileNav.classList.toggle("hidden");
+        document.getElementById("icon-open").classList.toggle("hidden");
+        document.getElementById("icon-close").classList.toggle("hidden");
+      });
+
+      // Year
+      document.getElementById("year").textContent = new Date().getFullYear();
+
+      // Fade-up on scroll
+      let io;
+      function observeFadeUp() {
+        if (io) io.disconnect();
+        io = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((e) => {
+              if (e.isIntersecting) e.target.classList.add("in");
+            });
+          },
+          { threshold: 0.1 },
+        );
+        document.querySelectorAll(".fade-up").forEach((el) => io.observe(el));
+      }
+      observeFadeUp();
+
+      // ============ GST CALCULATOR ============
+      (function () {
+        const amountEl = document.getElementById("gst-amount");
+        if (!amountEl) return;
+        const baseEl = document.getElementById("gst-base");
+        const taxEl = document.getElementById("gst-tax");
+        const totalEl = document.getElementById("gst-total");
+        const rateDisplayEl = document.getElementById("gst-rate-display");
+        const labelEl = document.getElementById("gst-amount-label");
+        const waLink = document.getElementById("gst-wa-link");
+        const modeBtns = document.querySelectorAll(".gst-mode-btn");
+        const rateBtns = document.querySelectorAll(".gst-rate-btn");
+
+        let mode = "add";
+        let rate = 18;
+
+        const fmt = new Intl.NumberFormat("en-IN", {
+          style: "currency",
+          currency: "INR",
+          maximumFractionDigits: 2,
+        });
+
+        function recalc() {
+          const n = parseFloat(amountEl.value) || 0;
+          let base, tax, total;
+          if (mode === "add") {
+            base = n;
+            tax = (n * rate) / 100;
+            total = n + tax;
+          } else {
+            base = n / (1 + rate / 100);
+            tax = n - base;
+            total = n;
+          }
+          baseEl.textContent = fmt.format(base);
+          taxEl.textContent = fmt.format(tax);
+          totalEl.textContent = fmt.format(total);
+          rateDisplayEl.textContent = String(rate);
+          labelEl.textContent =
+            mode === "add"
+              ? "Amount (excluding GST)"
+              : "Amount (including GST)";
+
+          const text = encodeURIComponent(
+            `Hi, I just used the GST Calculator on Accounts Ka Sathy.\n\nMode: ${mode === "add" ? "Add GST" : "Remove GST"}\nAmount: ${fmt.format(n)}\nGST Rate: ${rate}%\nBase: ${fmt.format(base)}\nGST: ${fmt.format(tax)}\nTotal: ${fmt.format(total)}\n\nPlease help me file this.`,
+          );
+          waLink.href = `https://wa.me/919073574155?text=${text}`;
+        }
+
+        modeBtns.forEach((btn) => {
+          btn.addEventListener("click", () => {
+            mode = btn.getAttribute("data-mode");
+            modeBtns.forEach((b) => {
+              const active = b === btn;
+              b.classList.toggle("bg-primary", active);
+              b.classList.toggle("text-white", active);
+              b.classList.toggle("shadow", active);
+              b.classList.toggle("text-primary/70", !active);
+              b.classList.toggle("hover:text-primary", !active);
+            });
+            recalc();
+          });
+        });
+
+        rateBtns.forEach((btn) => {
+          btn.addEventListener("click", () => {
+            rate = parseInt(btn.getAttribute("data-rate"), 10);
+            rateBtns.forEach((b) => {
+              const active = b === btn;
+              b.classList.toggle("bg-primary", active);
+              b.classList.toggle("text-white", active);
+              b.classList.toggle("border-primary", active);
+              b.classList.toggle("shadow", active);
+              b.classList.toggle("bg-white", !active);
+              b.classList.toggle("text-primary", !active);
+              b.classList.toggle("border-primary/15", !active);
+              b.classList.toggle("hover:border-accent", !active);
+            });
+            recalc();
+          });
+        });
+
+        amountEl.addEventListener("input", recalc);
+
+        // Comparison table
+        const rows = [
+          ["Monthly Cost", "₹35,000 – ₹70,000+ salary", "Starts at ₹2,499 / month"],
+          ["Response Time", "Office hours only", "WhatsApp reply within minutes"],
+          ["GST Filing", "Often outsourced separately", "Included, on-time, every month"],
+          ["Income Tax Planning", "Year-end scramble", "Quarterly proactive planning"],
+          ["Availability", "Single point of failure (sick leave / quits)", "Always-on team, never miss a deadline"],
+          ["Scalability", "Hire more = more salary", "Upgrade plan, instant capacity"],
+          ["Compliance Updates", "Depends on the person", "Tracked by our compliance team"],
+        ];
+        const tbody = document.getElementById("comparison-tbody");
+        if (tbody) {
+          tbody.innerHTML = rows
+            .map(
+              (r) => `
+            <tr class="border-t border-primary/5">
+              <td class="px-6 py-5 font-semibold text-primary text-sm md:text-base">${r[0]}</td>
+              <td class="px-6 py-5 text-primary/60 text-sm">
+                <div class="flex items-start gap-2"><span class="text-red-400 mt-0.5 shrink-0">✕</span><span>${r[1]}</span></div>
+              </td>
+              <td class="px-6 py-5 text-primary text-sm bg-soft/40">
+                <div class="flex items-start gap-2 font-medium"><span class="text-accent mt-0.5 shrink-0">✓</span><span>${r[2]}</span></div>
+              </td>
+            </tr>`,
+            )
+            .join("");
+        }
+
+        recalc();
+      })();
+
+      // Contact form -> WhatsApp
+      const form = document.getElementById("contact-form");
+      if (form) {
+        form.addEventListener("submit", (e) => {
+          e.preventDefault();
+          const fd = new FormData(form);
+          const text = `Hi, I'd like to enquire about Accounts Ka Sathy.%0A%0AName: ${encodeURIComponent(fd.get("name") || "")}%0ABusiness: ${encodeURIComponent(fd.get("business") || "")}%0APhone: ${encodeURIComponent(fd.get("phone") || "")}%0AEmail: ${encodeURIComponent(fd.get("email") || "")}%0AInterested in: ${encodeURIComponent(fd.get("interest") || "")}%0A%0A${encodeURIComponent(fd.get("message") || "")}`;
+          window.open(`https://wa.me/919073574155?text=${text}`, "_blank");
+        });
+      }
+    </script>
+  </body>
+</html>
